@@ -1,0 +1,40 @@
+[project]
+name = "search-ranking"
+version = "0.1.0"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "catboost>=1.2.10",
+    "ipykernel>=7.4.0",
+    "lightgbm>=4.6.0",
+    "matplotlib>=3.10.0",
+    "mlflow>=3.0.0",
+    "nbconvert>=7.16.0",
+    "numpy>=2.0.0",
+    "pandas>=2.2.0",
+    "pyarrow>=18.0.0",
+    "scikit-learn>=1.6.0",
+    "scipy>=1.15.0",
+    "snowballstemmer>=2.2.0",
+    "xgboost>=2.1.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+dl = [
+    "accelerate>=1.16.0",
+    "torch>=2.6.0",
+    "transformers>=5.0.0",
+]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.format]
+quote-style = "single"
+
+[tool.pytest.ini_options]
+testpaths = ["test_scripts.py"]
+pythonpath = ["."]

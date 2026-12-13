@@ -1,0 +1,47 @@
+[
+  {
+    "tier": "LGBM V2_TEXT (CPU)",
+    "params_m": 0.0,
+    "size_mb": 1.18,
+    "gpu_ms_per_search": 0.154,
+    "cpu_ms_per_search": 0.154,
+    "val_ndcg": 0.3088,
+    "stress_ndcg": 0.3074
+  },
+  {
+    "tier": "LGBM + Distilled 29M",
+    "params_m": 29.2,
+    "size_mb": 59.34,
+    "gpu_ms_per_search": 4.184,
+    "cpu_ms_per_search": 29.539,
+    "val_ndcg": 0.3109,
+    "stress_ndcg": 0.3096
+  },
+  {
+    "tier": "LGBM + RuModernBERT (150M)",
+    "params_m": 149.6,
+    "size_mb": 286.3,
+    "gpu_ms_per_search": 8.605,
+    "cpu_ms_per_search": NaN,
+    "val_ndcg": 0.3143,
+    "stress_ndcg": 0.3118
+  },
+  {
+    "tier": "Cascade K=20 -> Champion",
+    "params_m": 718.0,
+    "size_mb": 1374.5,
+    "gpu_ms_per_search": 8.6,
+    "cpu_ms_per_search": NaN,
+    "val_ndcg": 0.3221,
+    "stress_ndcg": 0.3193
+  },
+  {
+    "tier": "Full Champion (LGB_LF+SetRank)",
+    "params_m": 718.0,
+    "size_mb": 1373.3,
+    "gpu_ms_per_search": 14.638,
+    "cpu_ms_per_search": NaN,
+    "val_ndcg": 0.3227,
+    "stress_ndcg": 0.3196
+  }
+]

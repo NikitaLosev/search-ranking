@@ -1,0 +1,14 @@
+{
+  "model": "n-bor1sov/RuModernBERT-base-reranker-ru",
+  "revision": "46c58c8605609316d3cb9fae2aa02c72c635adae",
+  "epochs": 1,
+  "lr": 3e-05,
+  "schemes": [
+    "main",
+    "fold_a",
+    "final"
+  ],
+  "with_context": true,
+  "val_ndcg": 0.26853,
+  "sha256": "400616765db0cd63d6da82234408e30506e31806953c61322b8ea5aee22588e6"
+}

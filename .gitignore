@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
+TASK.md
+raw/
+submission/
+data/*.parquet
+data/embeddings/
+tracking/artifacts/

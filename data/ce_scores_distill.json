@@ -1,0 +1,16 @@
+{
+  "model": "cointegrated/rubert-tiny2",
+  "revision": "e8ed3b0c8bbf4fb6984c3de043bf7d2f4e5969ae",
+  "epochs": 2,
+  "lr": 0.00015,
+  "schemes": [
+    "main"
+  ],
+  "teachers": [
+    "bge",
+    "rumodernbert"
+  ],
+  "with_context": true,
+  "val_ndcg": 0.25153,
+  "sha256": "5e2bf322de035f3945b2819723c8989447a8c710992dc74e86f3713a3c9c5d5f"
+}

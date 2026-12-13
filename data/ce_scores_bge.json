@@ -1,0 +1,14 @@
+{
+  "model": "BAAI/bge-reranker-v2-m3",
+  "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+  "epochs": 1,
+  "lr": 2e-05,
+  "schemes": [
+    "main",
+    "fold_a",
+    "final"
+  ],
+  "with_context": false,
+  "val_ndcg": 0.25859,
+  "sha256": "49a683473aa138b0ed067430a86f99405281f67ec6ea5ca815aa3b227b3ad808"
+}
